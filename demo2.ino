@@ -1,18 +1,23 @@
 // Sketch: demo2.ino
-// Version: 2025.11.07
+// Version: 2025.11.08
 // Author: Larry Anderson
 //
-// This project demonstrates how to display a menu on an OLED display module.
+// This ESP32 microcontroller program displays a sample menu on an OLED display module.
 //
-// UCTRONICS 0.96 inch OLED module
-// 128x64 pixel display
-// SSD1306 driver
+// It uses the following 2 hardware components:
+//
+// 1. UCTRONICS
+//    0.96 inch 128x64 pixel display OLED module
+//
+// 2. Espressif Systems
+//    ESP32-C6-DEVKITC-1-N8-Microcontroller
 
 // I2C serial wire interface library
 #include <Wire.h>
 #define SDA_PIN 21
 #define SCL_PIN 22
 
+// SSD1306 OLED display libraries
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
 // oled width maximum pixels
